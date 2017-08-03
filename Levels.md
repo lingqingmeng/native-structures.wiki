@@ -24,6 +24,9 @@ Solved = passes 100% of tests
 
 
 ## Live interview
+### General notes
+* Given variance in companies, some times they will ask you questions that are super simple that many others more experienced devs will fail on. Hard to imagine until you talk to people way smarter than you that had no idea of solving something you thought was "basic". No real way to do well on everything, but sometimes aim higher than your comfort zone because you never know when you'll get lucky questions that you've seen before. 
+
 ### Level 2 
 * Difficulty will vary, leetcode will have trained you if you meet the above checkpoints.
 * Should be able to solve all problems without breaking a sweat/appearing nervous. If you do struggle on a problem make sure its simple and you do extra well on their harder problems.
