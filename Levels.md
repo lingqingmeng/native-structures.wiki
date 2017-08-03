@@ -27,7 +27,7 @@ Solved = passes 100% of tests
 ### General notes
 * Given variance in companies, some times they will ask you questions that are super simple that many others more experienced devs will fail on. Hard to imagine until you talk to people way smarter than you that had no idea of solving something you thought was "basic". No real way to do well on everything, but sometimes aim higher than your comfort zone because you never know when you'll get lucky questions that you've seen before. 
 * Hole in one solutions on leetcode are really important to practice, because if u manage to do that during an interview, you will literally have 40 minutes free time just hanging out with your interviewer.
-
+* So I always use like 3-5 letter variable names (within reason) and always go for function programming over time efficiency
 
 
 
